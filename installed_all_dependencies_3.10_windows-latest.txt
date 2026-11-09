@@ -33,7 +33,7 @@ convertdate==2.5.1
 coverage==7.16.2
 cryptography==50.0.2
 cycler==0.12.1
-databricks-sdk==0.162.0
+databricks-sdk==0.163.0
 datasets==5.1.0
 debugpy==1.8.22
 decorator==5.3.1
@@ -46,7 +46,7 @@ executing==2.3.0
 fastapi==0.162.2
 fastjsonschema==2.22.3
 filelock==4.1.0
--e git+https://github.com/MeiSiristhebest/FLAML@589e8d5ffca1e4d660e6f55f4f34d9b6ac0c8f28#egg=FLAML
+-e git+https://github.com/MeiSiristhebest/FLAML@9ec94718d879aa29cfc701997ef4c3d8c9d1ab02#egg=FLAML
 fonttools==4.65.0
 formulaic==1.2.2
 fqdn==1.6.0
