@@ -1,4 +1,4 @@
-coverage==7.17.2
+coverage==7.17.3
 dill==0.4.1
 hcrystalball==0.1.12
 ipykernel==7.4.0
@@ -26,4 +26,4 @@ statsmodels==0.15.0
 tensorboardX==2.6.5
 transformers==5.22.2
 xgboost==3.2.0
-Current commit hash: 73d9091eda8c7829b7208334602f3222a6166d9e
+Current commit hash: 5d6107b5ec98d69466146fce5325be0b921c6cae
